@@ -835,8 +835,11 @@
       }
     }
 
-    // 2. ONLINE RAZORPAY PAYMENT GATEWAY FLOW
+    // 2. ONLINE RAZORPAY PAYMENT GATEWAY FLOW (MAINTENANCE MODE ACTIVE)
     function startRazorpayPayment() {
+      alert("✨ Online Payment Gateway is currently upgrading to Zivara Fashion Merchant Services. Please try again shortly!");
+      return;
+
       const name = document.getElementById('custName').value.trim();
       const phone = document.getElementById('custPhone').value.trim();
       const email = document.getElementById('custEmail').value.trim();
